@@ -1,7 +1,7 @@
 # Image for the scheduled assessment job (Container Apps job). Offline by default; uploads reports
 # to the evidence store only when EVIDENCE_STORAGE_ACCOUNT is set (managed identity, no keys).
 # Base image pinned by digest (tag kept for readability); Dependabot's docker ecosystem bumps both.
-FROM python:3.13-slim@sha256:bf44cdfcb76cd3b41e879bc058fc37ec5872002ccfde7fcb765e218cde0cd79c
+FROM python:3.15-slim@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
 ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 AIMATURITY_HOME=/app
 RUN useradd --create-home --uid 10001 assessor
 WORKDIR /app
